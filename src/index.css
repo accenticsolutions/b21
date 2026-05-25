@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* B21 Luxury Salon Design System 
+Luxury colors: Black (#000000), White (#FFFFFF), Premium Yellow (#FFC700)
+Typography: Playfair Display (headings), Inter (body)
+*/
+
+@layer base {
+  :root {
+    /* Core Brand Colors */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+
+    /* Luxury Color Palette */
+    --luxury-black: 0 0% 0%;
+    --luxury-white: 0 0% 100%;
+    --luxury-yellow: 43 100% 50%;
+    
+    /* UI System Colors */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 0%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+
+    --primary: 0 0% 0%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 0%;
+
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 43 100% 50%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 43 100% 50%;
+
+    --radius: 0.75rem;
+    
+    /* Luxury Gradients */
+    --gradient-luxury: linear-gradient(135deg, hsl(0 0% 0%) 0%, hsl(0 0% 15%) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(43 100% 50%) 0%, hsl(45 100% 60%) 100%);
+    --gradient-overlay: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.3) 100%);
+    
+    /* Elegant Shadows */
+    --shadow-luxury: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    --shadow-gold: 0 10px 30px -5px rgba(255, 199, 0, 0.3);
+    --shadow-elegant: 0 4px 20px rgba(0, 0, 0, 0.1);
+    
+    /* Smooth Transitions */
+    --transition-luxury: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.2s ease;
+
+    /* Typography Scale */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+    --card: 0 0% 5%;
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 5%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 43 100% 50%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 43 100% 50%;
+    --accent-foreground: 0 0% 0%;
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 43 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+  @apply bg-background text-foreground font-body overflow-x-hidden;
+    font-family: var(--font-body);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Luxury Button Variants */
+  .btn-luxury {
+    @apply bg-accent text-accent-foreground hover:bg-accent/90 px-8 py-4 rounded-full font-semibold uppercase tracking-wider transition-all duration-300 shadow-gold;
+  }
+  
+  .btn-luxury:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-gold);
+  }
+  
+  .btn-outline-luxury {
+    @apply border-2 border-accent text-accent hover:bg-accent hover:text-accent-foreground px-8 py-4 rounded-full font-semibold uppercase tracking-wider transition-all duration-300;
+  }
+  
+  .btn-dark {
+    @apply bg-primary text-primary-foreground hover:bg-primary/90 px-8 py-4 rounded-full font-semibold uppercase tracking-wider transition-all duration-300;
+  }
+  
+  /* Luxury Text Styles */
+  .text-heading-xl {
+    @apply text-5xl md:text-7xl font-bold tracking-tight;
+    font-family: var(--font-heading);
+  }
+  
+  .text-heading-lg {
+    @apply text-3xl md:text-5xl font-semibold tracking-tight;
+    font-family: var(--font-heading);
+  }
+  
+  .text-heading-md {
+    @apply text-2xl md:text-3xl font-semibold;
+    font-family: var(--font-heading);
+  }
+  
+  /* Luxury Card Styles */
+  .card-luxury {
+    @apply bg-card/95 backdrop-blur-sm border border-border/20 rounded-2xl shadow-elegant;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-luxury hover:-translate-y-1;
+  }
+  
+  /* Video Overlay */
+  .video-overlay {
+    background: var(--gradient-overlay);
+  }
+  
+  /* Smooth reveal animations */
+  .reveal-up {
+    @apply opacity-0 translate-y-8 transition-all duration-700 ease-out;
+  }
+  
+  .reveal-up.revealed {
+    @apply opacity-100 translate-y-0;
+  }
+}
