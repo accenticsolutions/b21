@@ -11,7 +11,7 @@ const SUPABASE_STORAGE_URL = 'https://akbpveurkalpkuncswan.supabase.co/storage/v
 
 export const videos: VideoItem[] = [
   {
-    id: 'botox-treatment',
+    id: 'btx-treatment',
     title: 'BTX Treatment',
     teaser: `${SUPABASE_STORAGE_URL}/teasers/botox-treatment-teaser.mp4`,
     full: `${SUPABASE_STORAGE_URL}/botox-treatment.mp4`,

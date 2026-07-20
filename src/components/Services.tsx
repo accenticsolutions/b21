@@ -25,7 +25,7 @@ const Services = () => {
     {
       title: 'BTX',
       description: 'Revitalize your hair with our professional BTX hair treatment.',
-      image: '/images/services/botox.jpeg',
+      image: '/images/services/btx.jpeg',
       price: '₹3,999',
       priceSuffix: 'onwards',
       whatsappMessage: 'Hi B21! I want to know more about Hair BTX.'

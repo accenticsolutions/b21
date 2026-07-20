@@ -29,7 +29,7 @@ const Footer = () => {
     "hair smoothening price in bhubaneswar", "hair smoothening price", "hair spa price in bhubaneswar", "hair spa price",
     "hair spa price in odisha", "hair and face spa price in bhubaneswar", "hair straightening price in bhubaneswar",
     "hair straightening in bhubaneswar", "hair straightening in bbsr", "permanent hair straightening price in bhubaneswar",
-    "keratin treatment price in salon near me", "hair botox treatment price in bhubaneswar", "hair botox price in bhubaneswar",
+    "keratin treatment price in salon near me", "hair btx treatment price in bhubaneswar", "hair btx price in bhubaneswar",
     "nanoplastia hair treatment price in bhubaneswar", "korean hair spa price bhubaneswar",
     "hair keratin treatment price near bhubaneswar odisha", "hair keratin offer bhubaneswar",
     "hair colour price in bhubaneswar", "hair colour in b21 salon price", "hair extensions in bhubaneswar price list",
@@ -101,7 +101,7 @@ const Footer = () => {
             {/* SEO Keywords - Non-clickable */}
             <div className="mt-6 pt-4 border-t border-white/10">
               <p className="text-[10px] text-white/30 leading-relaxed">
-                Best salon in Bhubaneswar • Best hair salon Bhubneswar • Hair spa price in Bhubaneswar • Hair smoothening price in Bhubaneswar • Hair straightening price in Bhubaneswar • Hair botox treatment price • Keratin treatment price • Permanent hair straightening • Nail extension Bhubaneswar • Bridal makeup in Bhubaneswar • Salon near me • Hair salon in Bhubaneswar • Salons in Saheed Nagar • B21 Salon Bhubaneswar • Beauty parlour near me • Top salon in BBSR • Hair extensions Bhubaneswar • Hair colouring price • Unisex salon near me • Gents salon near me • Hair cut price Bhubaneswar
+                Best salon in Bhubaneswar • Best hair salon Bhubneswar • Hair spa price in Bhubaneswar • Hair smoothening price in Bhubaneswar • Hair straightening price in Bhubaneswar • Hair btx treatment price • Keratin treatment price • Permanent hair straightening • Nail extension Bhubaneswar • Bridal makeup in Bhubaneswar • Salon near me • Hair salon in Bhubaneswar • Salons in Saheed Nagar • B21 Salon Bhubaneswar • Beauty parlour near me • Top salon in BBSR • Hair extensions Bhubaneswar • Hair colouring price • Unisex salon near me • Gents salon near me • Hair cut price Bhubaneswar
               </p>
             </div>
           </motion.div>

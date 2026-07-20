@@ -45,7 +45,7 @@
 ```json
 - Hair Smoothening (₹1,499)
 - Hair Straightening (₹2,599)
-- Hair Botox Treatment (₹3,999)
+- Hair Btx Treatment (₹3,999)
 - Bridal Makeup (₹7,000)
 - Facial Treatment (₹1,250)
 - And more...
